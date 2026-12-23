@@ -1,7 +1,7 @@
 {
   "name": "ryze-tiktok-ads",
   "displayName": "TikTok Ads by Ryze AI",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "TikTok Ads plugin for Claude by Ryze AI. Run a TikTok Ads audit, find wasted spend, spot creative fatigue (ad fatigue), explain a drop in conversions or a rising CPA, check TikTok Pixel and Events API tracking, and review Spark Ads. The Ryze AI TikTok Ads MCP reads your live campaigns, ad groups, ads, spend and conversions, or you can upload TikTok Ads Manager exports. Ryze AI can pause ads and change budgets, only after you approve each change. Live data needs a Ryze AI account.",
   "author": {
     "name": "Ryze AI",
