@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-audit
-description: 'TikTok Ads audit with Ryze AI: find wasted spend, tracking problems, high cost per result and ad groups to turn off, and rank the problems by the ad spend they touch. Use when asked "audit my TikTok ads", "where am I wasting money on TikTok", "which ad groups should I turn off". For a sudden rise in cost use tiktok-ads-performance-drop; for tired ads use tiktok-ads-creative-fatigue.'
+description: 'TikTok Ads audit: find wasted spend, tracking problems, high cost per result and ad groups to turn off, and rank the problems by the ad spend they touch. Use when asked "audit my TikTok ads", "where am I wasting money on TikTok", "which ad groups should I turn off". For a sudden rise in cost use tiktok-ads-performance-drop; for tired ads use tiktok-ads-creative-fatigue.'
 ---
 
 # TikTok Ads audit

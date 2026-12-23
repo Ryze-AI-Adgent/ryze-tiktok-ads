@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-performance-drop
-description: 'TikTok Ads performance drop analysis with Ryze AI: find out why CPA went up or sales fell, which campaigns and ad groups are behind it, and whether ad prices, clicks or conversions moved. Use when asked "why did my TikTok CPA go up", "TikTok sales dropped this week", "what changed in my TikTok ads". For a general review without a sudden change use tiktok-ads-audit.'
+description: 'TikTok Ads performance drop analysis: find out why CPA went up or sales fell, which campaigns and ad groups are behind it, and whether ad prices, clicks or conversions moved. Use when asked "why did my TikTok CPA go up", "TikTok sales dropped this week", "what changed in my TikTok ads". For a general review without a sudden change use tiktok-ads-audit.'
 ---
 
 # TikTok Ads performance drop
