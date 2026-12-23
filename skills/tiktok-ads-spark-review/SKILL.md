@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-spark-review
-description: 'Checks whether creator permissions for TikTok Spark Ads cover the whole campaign, how much spend depends on posts that will expire, and how Spark Ads compare with other ads in the same ad group. Use when asked "which Spark Ads authorizations expire soon", "are my creator posts cleared for this campaign", "do Spark Ads work better for us". For worn-out videos use tiktok-ads-creative-fatigue.'
+description: 'Spark Ads review with Ryze AI: check whether TikTok creator authorizations cover the whole campaign, how much spend depends on posts that expire, and how Spark Ads compare with other ads. Use when asked "which Spark Ads authorizations expire soon", "are my creator posts cleared for this campaign", "do Spark Ads work better for us". For worn-out videos use tiktok-ads-creative-fatigue.'
 ---
 
 # Spark Ads review

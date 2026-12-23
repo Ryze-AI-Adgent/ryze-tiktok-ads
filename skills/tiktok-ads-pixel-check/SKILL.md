@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-pixel-check
-description: 'Checks whether TikTok purchase numbers can be trusted: compares them with real shop orders and Google Analytics, and uses Events Manager screenshots to look for double counting between the Pixel and the Events API. Use when asked "TikTok shows more purchases than Shopify", "is my TikTok pixel working", "TikTok conversions stopped", "is the Events API counting twice". For weak results with healthy tracking use tiktok-ads-audit.'
+description: 'TikTok Pixel and Events API check with Ryze AI: compare TikTok purchases with real shop orders and Google Analytics, and look for double counting in conversion tracking. Use when asked "TikTok shows more purchases than Shopify", "is my TikTok pixel working", "TikTok conversions stopped", "is the Events API counting twice". For weak results with healthy tracking use tiktok-ads-audit.'
 ---
 
 # TikTok pixel and Events API check

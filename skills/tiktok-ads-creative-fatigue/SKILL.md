@@ -1,6 +1,6 @@
 ---
 name: tiktok-ads-creative-fatigue
-description: 'Compares every TikTok ad with its own first weeks and shows which ones are wearing out, which only need watching, and whether to replace the video or widen the audience. Use when asked "are my TikTok ads fatigued", "which TikTok ads should I replace", "is this video worn out". For a full account review use tiktok-ads-audit; for a rise in cost across the account use tiktok-ads-performance-drop.'
+description: 'TikTok Ads creative fatigue check with Ryze AI: find video ads that are wearing out compared with their own first weeks, and see whether to replace the video or widen the audience. Use when asked "are my TikTok ads fatigued", "which TikTok ads should I replace", "is this video worn out". For a full account review use tiktok-ads-audit; for a rise in cost across the account use tiktok-ads-performance-drop.'
 ---
 
 # TikTok creative fatigue check
