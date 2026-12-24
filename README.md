@@ -1,6 +1,6 @@
 # TikTok Ads by Ryze AI
 
-Ask Claude about your TikTok Ads and get an answer built on your own numbers: where money goes without results, which videos are wearing out, why costs rose, whether TikTok counts your sales correctly, and which creator posts are cleared for your next campaign. Each answer starts with the main point, shows the figures behind it and ends with a few next steps. Once you confirm a step, Claude can switch campaigns, ad groups and ads on or off, or change a budget.
+Ask your AI assistant about your TikTok Ads and get an answer built on your own numbers: where money goes without results, which videos are wearing out, why costs rose, whether TikTok counts your sales correctly, and which creator posts are cleared for your next campaign. Each answer starts with the main point, shows the figures behind it and ends with a few next steps. Once you confirm a step, the assistant can switch campaigns, ad groups and ads on or off, or change a budget.
 
 Ryze AI is independent of TikTok. TikTok does not make, sponsor or endorse this plugin.
 
@@ -14,7 +14,7 @@ Ryze AI is independent of TikTok. TikTok does not make, sponsor or endorse this 
 
 ## Skills
 
-| Skill | Ask Claude | What you get |
+| Skill | What to ask | What you get |
 |---|---|---|
 | `tiktok-ads-audit` | "Where am I wasting money on TikTok?" | Problems ranked by the spend they touch, and up to three next steps |
 | `tiktok-ads-creative-fatigue` | "Are my TikTok ads worn out?" | A verdict for each ad: keep, watch, replace or not enough data |
@@ -24,16 +24,16 @@ Ryze AI is independent of TikTok. TikTok does not make, sponsor or endorse this 
 
 ## What you need
 
-- **For live data:** a Ryze AI account with an active plan or trial, and your TikTok Ads account connected in it. For the pixel check, Shopify and Google Analytics help too. Frequency, pixel events, learning status and Spark Ads permissions are not in the live data, so Claude will ask for a screenshot or export.
+- **For live data:** a Ryze AI account with an active plan or trial, and your TikTok Ads account connected in it. For the pixel check, Shopify and Google Analytics help too. Frequency, pixel events, learning status and Spark Ads permissions are not in the live data, so the assistant will ask for a screenshot or export.
 - **For files:** CSV or XLSX reports from TikTok Ads Manager with cost, impressions, clicks and conversions. Screenshots work as well, with less detail.
 
 ## How it connects
 
-The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, run by Ryze AI. When you first use live data, Claude asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. Claude then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
+The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, run by Ryze AI. When you first use live data, your AI assistant asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. The assistant then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
 
 ## What the server can do
 
-All Ryze AI plugins share one server, so it has more tools than this plugin needs. Claude can see them once you sign in. They work only on platforms you connected.
+All Ryze AI plugins share one server, so it has more tools than this plugin needs. Your assistant can see them once you sign in. They work only on platforms you connected.
 
 - **Read:** campaigns, spend and results from Google Ads, Meta Ads, Microsoft Ads, TikTok Ads and LinkedIn Ads; ads in the public Meta Ad Library; Google Analytics 4 and Search Console reports; Google Drive files and sheets; Shopify products, content and order totals; WordPress posts and pages.
 - **Change ads:** turn campaigns, ad groups or ad sets, ads and keywords on or off, change budgets and keyword bids, add keywords, create and edit Google search ads, upload images to Google Ads, and apply or dismiss Google Ads recommendations.
@@ -48,9 +48,9 @@ It has no tools that control a web browser.
 
 ## Stay in control
 
-The skills tell Claude to read first, show you every change with its old and new value, and wait for your yes. That is an instruction, not a technical lock. You can also:
+The skills tell the assistant to read first, show you every change with its old and new value, and wait for your yes. That is an instruction, not a technical lock. You can also:
 
-- open the settings of this connector in Claude and block the tools you do not want, or have Claude ask before using them;
+- open the connector settings in your AI app and, where the app allows it, block the tools you do not want or require a confirmation before they run;
 - connect only the platforms you need;
 - work from files and not sign in at all.
 
